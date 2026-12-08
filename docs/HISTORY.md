@@ -188,7 +188,7 @@ pywebview, pyinstaller 6.22) / PC 카톡 실행 중.
 | UI | 납품용 대시보드 v1.1(시작 화면·4페이지·상태별 배너·자동 재연결·알림) + 데모 모드 |
 | 저장소 | public 유지 결정, `.gitignore` 에 `pc/watch.json`, 브랜치 정리(master 단일) |
 
-**현재 상태:** master `v1.1.0`, exe 는 `pc/dist/KakaoInoutDetector.exe`(빌드 산출물, 커밋 안 함).
+**현재 상태:** master `v1.1.0`(2026-12-08 태그·릴리스 게시), exe 는 `pc/dist/KakaoInoutDetector.exe`(빌드 산출물, 커밋 안 함).
 테스트 계정 실측 scanning → live, 방 탐지·들낙 판정 정상.
 
 **운영 주의:**
@@ -202,3 +202,12 @@ pywebview, pyinstaller 6.22) / PC 카톡 실행 중.
 - [ ] 강퇴(6)·초대(1) 피드 포맷 실측.
 - [ ] 카톡 버전업 시 codec 파라미터·테이블/컬럼명·피드 JSON 재확인.
 - [ ] 배포 PC 의 백신 오탐·권한 차단 확인, exe 코드 서명 검토.
+
+## 2026-12-08 v1.1.0 릴리스
+
+- master(`a27d176`+devtools) 기준으로 exe 재빌드(PyInstaller 6.20, Python 3.13) → 태그 `v1.1.0`,
+  GitHub Release 정식 게시(드래프트였던 것 교체). exe SHA-256 은 릴리스 노트에 기재.
+- 릴리스 전 검증: `devtools/demo_test.py`(데모 이벤트 증가·POST 0건·JS 오류 없음),
+  `devtools/ui_shots.py`(상태별 화면, 오프라인 모의 외 JS 오류 없음). 실카톡 실행 테스트는 생략
+  (이 PC 카톡은 실계정일 수 있어 운영 주의에 따라 돌리지 않음).
+- 위 '남은 과제 / 미검증' 항목은 그대로 남음(실측이 필요한 것들) — 다음 버전에서 다룸.
